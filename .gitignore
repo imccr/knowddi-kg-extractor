@@ -1,0 +1,5 @@
+# extracted subgraph cache (regenerated, large)
+data/drugbank/digraph_hop_*/
+*.zip
+__pycache__/
+*.pyc
