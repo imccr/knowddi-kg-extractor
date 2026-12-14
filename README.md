@@ -14,7 +14,8 @@ Output cache: `data/drugbank/digraph_hop_2_BKG_file/`
 - `--hop 2` matches the KnowDDI paper.
 - `--max_nodes_per_hop` caps neighbours sampled per hop (lower = faster).
   It does **not** drop interactions.
-- `--max_links` defaults to 250000, which keeps **all** 135,187 interactions.
+- `--max_links` defaults to 250000, which keeps **all** interactions
+  (train 135,023 / valid 19,279 / test 38,528).
 
 ## Long runs (laptop can be closed)
 
